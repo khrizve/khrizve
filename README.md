@@ -39,10 +39,10 @@ Currently    →  crafting something interesting
 <!-- RECENT:START -->
 | Project | Description | Language | Last push |
 |---------|-------------|----------|-----------|
+| **[wizvid](https://github.com/khrizve/wizvid)** | — | Python | 2026-12-24 |
 | **[luna](https://github.com/khrizve/luna)** | — | Python | 2026-12-23 |
 | **[skill-map](https://github.com/khrizve/skill-map)** | — | Python | 2026-12-11 |
 | **[fydp](https://github.com/khrizve/fydp)** | — | — | 2026-12-11 |
-| **[nfs](https://github.com/khrizve/nfs)** | — | HTML | 2026-12-07 |
 <!-- RECENT:END -->
 
 <sub>Auto-updated with my 4 most recently pushed repositories.</sub>
