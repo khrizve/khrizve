@@ -39,8 +39,8 @@ Currently    →  crafting something interesting
 <!-- RECENT:START -->
 | Project | Description | Language | Last push |
 |---------|-------------|----------|-----------|
+| **[obelisk-connect](https://github.com/khrizve/obelisk-connect)** | — | Kotlin | 2027-01-02 |
 | **[luna](https://github.com/khrizve/luna)** | — | Python | 2026-12-31 |
-| **[obelisk-connect](https://github.com/khrizve/obelisk-connect)** | — | Kotlin | 2026-12-30 |
 | **[wizvid](https://github.com/khrizve/wizvid)** | — | Python | 2026-12-29 |
 | **[skill-map](https://github.com/khrizve/skill-map)** | — | Python | 2026-12-11 |
 <!-- RECENT:END -->
